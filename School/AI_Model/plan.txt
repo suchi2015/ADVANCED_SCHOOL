@@ -1,0 +1,123 @@
+lessons
+	-> there should be a upload option ( for staff) 
+	-> it should have some options like 
+		->1 summary ( just enable to students if the current chater is that of if staff enables only it 				should display on student UI)
+		->2 MCQ questions (generator) ( it should review the uploaded document for this lesson and then 				generate mcq questions based on priority, no of questions  selected by staff )
+			-> it should have a feature like google classroom so that after generated the mcq questions 			it should have a send button ( for staff)  on clicking the submit button it should show the 			list of students ( like if the staff In a 5 th class folder and maths subject folder and 5 			th chapter then it should show the list of 5th class students and then should have select 			all checkbox and individual check box and ) after send then studend get an notification on 			their portal( or email ) that you have a assignement on this date and it should have some 			due date to write that exam . and if students write and send then staff should 
+			see a list of responses from students . and enable to give marks and send acknowledge to 			students .
+        ->  a label lip sync videos ( to read that selected paragraph )
+        ->  a button to translate that selected part into given spectific languages
+
+attendance portal 
+        ->(like vibho hcm)check in option( to overcome real time late arrivals )
+        ->Attendance calculation 
+        -> provide gifts based on attendance 
+
+Leader board 
+    -> decide Leader( based on marks ) . if any tie break then staff should able to decide the leader .
+    -> gifts assign based on leader position
+    -> responsibilities of roles of the student ( all students should know the rolse and responsibilities of each role so that it bring a competiotion mode in children)
+
+
+academic calender 
+    -> holidays and linked with attendance 
+    -> staff salary details ( each should see only their salry details and admin can allow to see all staff salry details and he can able to reduce and increase the salry based on extra self taking holidays )
+    ->  leaves and everything related staff and students also 
+    -> exams dates and preparation planning calender 
+
+dashboard for the admin and staff and student should be different with some  buttons and visible screen options 
+
+
+
+
+youtube generator 
+mcq generator 
+proof read 
+assay grader 
+text question
+text summarizer 
+lesson plan
+ppt generator 
+worksheet generator 
+text rewritter
+report card 
+
+
+required models:
+lessons:
+    title
+    classname
+    subject
+    chapter 
+    filepath
+    createdBy
+
+assignment:
+    lessons:
+    due_date:
+    created by:
+
+required 
+
+ ai model :
+     ->  for summarization and ( llama2)  gpt-4o-mini
+     -> ai mcq generation and llama-3 
+     -> text generation  and Test marks and all regarding test generation ( like test paper generation ) mistral - 7b 
+     -> lesson plan generator and ( how to teach it to the students )
+     -> tenaslator ( for specific lines ) mistral
+     -> summary generator in a specific language (user choosen language)
+
+
+ 
+     -> django for backend  + react for the frontend 
+
+
+ llama2 and gpt2 or 3 models for chatbot and 
+
+ test :
+  test name:
+  due date:
+  conducted Date:
+
+marks List:
+ test :foriegn key 
+ attended student :
+ present students :
+ total students :
+ 
+ llm models ans transformers and bert robert and  translator ( models ) 
+
+if there is any chance can apply sentiment analysis then will do that 
+
+  
+ai models:
+
+    -> for summarization :
+                        -> BART, mBART, prgasus,T5 / mT5
+
+    -> MCQ and  test paper generation  :
+                        ->llm models ( gpt-4 , gpt 40, claude, llama2- 70b)
+      -> for summarization :
+                        -> gpt family,claude, llama2. mistral, falcon
+      -> for lesson plan generator :
+                        ->  llm models, like RAG and  claude style models
+      -> for Translator :
+                        -> marianMT, M2M100, NLLB-200
+      -> for summary generator in user selected language :
+                        -> M2M100, mBART,T5 / mT5
+                
+Feature	Best Model Type	Suggested Model
+📄 Summarization	LLM	GPT / LLaMA
+❓ MCQ Generation	LLM	GPT / Mistral
+📝 Test Paper Generation	LLM	GPT / LLaMA
+📚 Lesson Plan Generator	LLM	GPT
+🌍 Translation	Translation Model	See below
+🌐 Multilingual Summary	LLM	GPT / LLaMA
+🧪 Essay Grading	LLM	GPT
+
+
+
+ so need some transformers and  llm models and required another models 
+
+  i dont know what i am doing now no one talking with me krishnayya 
+        
